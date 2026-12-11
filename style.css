@@ -120,13 +120,11 @@ nav.nav-hidden {
     inset: 0;
     z-index: -1;
     background:
-        linear-gradient(
-            180deg,
+        linear-gradient(180deg,
             rgba(11, 11, 16, 0.35) 0%,
             rgba(11, 11, 16, 0.25) 35%,
             rgba(11, 11, 16, 0.75) 75%,
-            var(--bg-color) 100%
-        );
+            var(--bg-color) 100%);
 }
 
 .hero-content {
@@ -144,11 +142,25 @@ nav.nav-hidden {
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
-    background-color: rgba(12, 12, 187, 0.25);
+    background-color: rgba(243, 110, 1, 0.25);
     margin-top: 20px;
     padding: 5px 20px;
     border-radius: 10px;
     display: inline-block;
+}
+
+.section-label-hero {
+
+    color: rgba(0, 0, 0, 0.734);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    background-color: rgba(227, 88, 7, 0.635);
+    margin-top: 20px;
+    padding: 5px 20px;
+    border-radius: 10px;
+    display: inline-block;
+
 }
 
 .hero-content h1 {
@@ -243,7 +255,6 @@ h3 {
 
 .about-text {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
-
 }
 
 .skills-grid {
@@ -342,14 +353,14 @@ h3 {
     font-size: 11px;
 }
 
-.project-card > a {
+.project-card>a {
     margin-top: 20px;
     color: var(--accent-light);
     font-size: 14px;
     font-weight: 600;
 }
 
-.project-card > a:hover {
+.project-card>a:hover {
     color: white;
 }
 
@@ -457,12 +468,10 @@ footer p {
 
     .hero-overlay {
         background:
-            linear-gradient(
-                180deg,
+            linear-gradient(180deg,
                 rgba(11, 11, 16, 0.45),
                 rgba(11, 11, 16, 0.65) 55%,
-                var(--bg-color) 100%
-            );
+                var(--bg-color) 100%);
     }
 
     main {
@@ -524,7 +533,7 @@ footer p {
     }
 }
 
-.reveal { 
+.reveal {
     opacity: 0;
     transform: translateY(50px);
     transition: opacity 1.5s ease, transform 1.5s ease;
